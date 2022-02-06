@@ -7,7 +7,7 @@ CART315 Wiki - Angel CC
 * Much is missing. What would you prioritize as your first suggestion? 
 * Any favorite/least favorite moments?
 * What did you think of the current proportions among the different elements?
-* This prototype is not foolproof, pls don't experiment with your keyboard unless direct to do so - sorry :')*
+(This prototype is not foolproof, pls don't experiment with your keyboard unless direct to do so - sorry :') )
 
 ## Concept
 ### * Please read only after having play-tested and answered the questions*
