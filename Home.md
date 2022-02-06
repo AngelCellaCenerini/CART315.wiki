@@ -2,7 +2,7 @@ CART315 Wiki - Angel CC
 # Prototype 01
 ## Questions for Playtesters
 * What do you think is the (potential) game about?
-* What could have been explained better when introducing the prototype?
+* Regarding instructions (or lack thereof), how clear is the gameplay experience? 
 * What did you find the most confusing about the experience?
 * Much is missing. What would you prioritize as your first suggestion? 
 * Any favorite/least favorite moments?
