@@ -15,6 +15,8 @@ CART315 Wiki - Angel CC
 ### Summary
 Experimenting with the basics of Unity via a "dating simulator" of sorts. The player can collect charming or awkward interactions(currently unlabeled floating cubes) on different "floors/spaces" to bring back to the date and try to impress them. Or maybe not?
 
-Although many mechanics are still missing, this project would gamify the settings of a first date by exaggerating the player's feelings, with different spaces affecting their "health" and overall socialization. For instance, the first floor, where the date is positioned, makes the player anxious after a while, whereas a more private space like the restroom gives the player space to breathe and "refill" their energy(however, this will likely not be intuitive without graphic or acoustic indications currently missing). Throughout different spaces/rooms, one can collect interactions to win over (or not) the date.
+Although many mechanics are still missing, this project would gamify the settings of a first date by exaggerating the player's feelings, with different spaces affecting their "health" and overall socialization. For instance, the first floor, where the date is positioned and constantly gazing over, makes the player increasingly anxious, decreasing a hypothetical 'health bar'. By contrast, more private spaces like the current restroom give the player space to breathe and "refill" their energy (admittedly, this will likely not be intuitive without graphic or acoustic indications currently missing). Throughout different spaces/rooms, one can collect interactions to win over (or not) the date.
+
+
 
 ## Playtesting - Conclusions
