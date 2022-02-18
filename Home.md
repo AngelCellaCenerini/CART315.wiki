@@ -19,7 +19,7 @@ Although many mechanics are still missing, this project would gamify the setting
 Through the prototype three main points need to be explored:
 1. Whether the user can recognize the context of a date given a simple scene and few caricatured elements(lanterns, candle, low lights, etc) recreating a certain atmosphere;
 2. Whether the player can identify the restroom as a sort of 'safe heaven' to temporarily escape the date;
-3. Whether the player can make sense of the current "objective" of the prototype - aka, "collect" interactions to bring back to the date - without any given instructions, as well as how enjoyable/unpleasant the lack of guidelines can be. 
+3. Whether the player can make sense of the current objective of the prototype - aka, "collecting interactions" to bring back to the date - without any given instructions, as well as how enjoyable/unpleasant the lack of guidelines can be. 
 
 
 ## Playtesting - Conclusions
