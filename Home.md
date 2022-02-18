@@ -23,6 +23,7 @@ Through the prototype three main points need to be explored:
 
 
 ## Playtesting - Conclusions
+Overall, the playtesting helped understand whether some notions and visual metaphors implemented in the prototype were too internalized for the player to understand or relate to, as well as gathering feedback on the actual gameplay experience.
 1. Next to all playtesters could read the attempted atmosphere; not necessarily because they have experienced a 'candle/lantern-lit' dinner, but exactly because of the mostly exaggerated props littering the scene;
 2. Most players were confused about the apparently divided floors, but generally did recognize the restroom space as a sort of escape from the first floor.
 3. Very interesting yet contrasting results; while some players were rightfully confused or eventually annoyed at the lack of explicit directives, others enjoyed the liberty of independently exploring and understanding the prototype without guidelines. Brings up the question of to which point is a game poorly designed rather than simply not to the player's taste.
